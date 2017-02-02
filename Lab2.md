@@ -1,0 +1,1 @@
+![](https://github.com/SivaLinga/BigDataSP17/blob/master/LAB2/Screenshot%20from%202017-02-01%2023-22-47.png)
