@@ -25,3 +25,4 @@ and the consusion matrix is generated for trains as fountain drinks with an accu
 
 ![](https://github.com/SivaLinga/BigDataSP17/blob/master/LAB4/Documentation/confusion%20Matrix.png)
 
+The data related to the key descriptors, clusters, cluster centers and histograms are stored in the [Model folder](https://github.com/SivaLinga/BigDataSP17/tree/master/LAB4/source%20code/ImageClass/data/model)
