@@ -26,3 +26,17 @@ and the consusion matrix is generated for trains as fountain drinks with an accu
 ![](https://github.com/SivaLinga/BigDataSP17/blob/master/LAB4/Documentation/confusion%20Matrix.png)
 
 The data related to the key descriptors, clusters, cluster centers and histograms are stored in the [Model folder](https://github.com/SivaLinga/BigDataSP17/tree/master/LAB4/source%20code/ImageClass/data/model)
+
+
+# Rest API
+
+By using the [Image classification model](https://github.com/SivaLinga/BigDataSP17/blob/master/LAB5/SourceCode/ImageClassification/image_classification/src/main/scala/SimpleServer.scala), testing is done from Remote application
+
+Web application for testing:
+![](https://github.com/SivaLinga/BigDataSP17/blob/master/LAB5/Documentation/Rest_API/Screenshot%20from%202017-02-26%2022-34-00.png)
+
+predictions:
+
+![](https://github.com/SivaLinga/BigDataSP17/blob/master/LAB5/Documentation/Rest_API/Screenshot%20from%202017-02-26%2022-31-24.png)
+
+![](https://github.com/SivaLinga/BigDataSP17/blob/master/LAB5/Documentation/Rest_API/Screenshot%20from%202017-02-26%2022-31-00.png)
