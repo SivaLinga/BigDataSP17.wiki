@@ -1,1 +1,2 @@
-nbfgf
+I finished the lab assignment already. I am having a problem with my Github. I am working with the problem of pushing lab files into the github.
+Hopefully, I can solve this problem by 24thMarch in the class.
