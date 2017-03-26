@@ -9,3 +9,5 @@ Lab program:
 
 Output:
 ![](https://github.com/SivaLinga/BigDataSP17/blob/master/LAB8/Documentation/lab8output.png)
+
+Accuracy: 90.61%
