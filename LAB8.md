@@ -1,2 +1,11 @@
-I finished the lab assignment already. I am having a problem with my Github. I am working with the problem of pushing lab files into the github.
-Hopefully, I can solve this problem by 24thMarch in the class.
+# Softmax Classification
+
+## Dataset:
+Google Drive link:
+[Dataset](https://drive.google.com/drive/folders/0ByR_Jz5nBs5jXzdOQXpyOUltT3c)
+
+Lab program:
+[Softmax classification](https://github.com/SivaLinga/BigDataSP17/tree/master/LAB8/SourceCode/MNIST_SOFTMAX)
+
+Output:
+![](https://github.com/SivaLinga/BigDataSP17/blob/master/LAB8/Documentation/lab8output.png)
